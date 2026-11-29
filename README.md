@@ -2,6 +2,8 @@
 
 tic-tools is a set of four Mac apps for working with AI agents and the tools around them. They share a retro look and each works on its own.
 
+Linux support is a work in progress. You can build companion tools and command-line utilities from source today, but there are no Linux desktop apps yet.
+
 ## See it in action
 
 https://github.com/user-attachments/assets/b11eb0b2-d2bf-4449-ad04-ed6baa4d26b6
