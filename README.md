@@ -4,7 +4,7 @@ Four macOS apps for people who work with AI agents. Your agents can use them fro
 
 Linux support is a work in progress. You can build command-line tools from source and pair some with your Mac, but there are no Linux desktop apps yet.
 
-- [**Visualizer**](https://github.com/driptothebone/visualizer) · See what your agents are doing and track usage and estimated costs.
+- [**visualizer**](https://github.com/driptothebone/visualizer) · See what your agents are doing and track usage and estimated costs.
 - [**voice-hub**](https://github.com/driptothebone/voice-hub) · Dictate and hear text read aloud with local speech models.
 - [**snippet-bar**](https://github.com/driptothebone/snippet-bar) · Keep your go-to prompts and commands one click away.
 - [**services-hub**](https://github.com/driptothebone/services-hub) · See what's running and manage your local services.
